@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Happy Birthday Gow ❤️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- FIRST PAGE -->
+    <div id="first-page" class="page active">
+        <h1 class="title">It's your dayyy girll 🎉💕</h1>
+        <button id="openBtn" class="open-btn">Open</button>
+    </div>
+
+    <!-- SECOND PAGE -->
+    <div id="second-page" class="page hidden">
+        
+        <h1 class="main-text">Happy birthday my beautiful woman 😭💋</h1>
+
+        <div class="kiss-container"></div>
+
+        <div class="message-box">
+            <p>Happy birthday my favourite 😭💋</p>
+            <br>
+            <p>Aaaaa it’s the very first birthday since we met… and haaa you know something? It’s been <b>293 days</b> together now 💋🥹</p>
+            <p><b>BUT HONESTLY, IT FEELS LIKE I’VE KNOWN YOU FOR YEARS.</b></p>
+
+            <p>Every single day with you has felt so real, so deep, and so special. Even from miles away, you make me feel so happy. Your smile, your patience, your love… everything about you makes me feel like I’ve found something truly rare 💎</p>
+
+            <p>From the day we started messaging, the first thing I check every morning is your message 🥹</p>
+
+            <p>And I still remember the first time I saw you… in that blue and white dress, with your open hair… aaaaa 😭 I fell for you all over again that day 🥹🤌🏻</p>
+
+            <p>Kuttaaaa, you’re the girl I think about every second. I don’t even know why, but I’m addicted to you. I love you sooo much… more than I can ever explain.</p>
+
+            <p>I wish I could be there with you on your day, holding you close and making you laugh like I always want to.</p>
+
+            <p>You deserve all the love in the world, and I promise I’ll keep trying to give you every bit of it 🥹💋</p>
+
+            <p><b>I PROMISE I PROMISE I PROMISE.</b></p>
+
+            <p><b>I LOVE YOU SO MUCH.</b></p>
+            <p><b>HAPPY BIRTHDAY MY LOVE.</b></p>
+            <p><b>YOU ARE MY EVERYTHING AND I MEAN IT 🥹💋💋💋</b></p>
+        </div>
+    </div>
+
+    <audio id="bgMusic" src="music.mp3"></audio>
+    <script src="script.js"></script>
+</body>
+</html>

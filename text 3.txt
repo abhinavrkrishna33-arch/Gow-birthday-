@@ -1,0 +1,31 @@
+const openBtn = document.getElementById("openBtn");
+const firstPage = document.getElementById("first-page");
+const secondPage = document.getElementById("second-page");
+const music = document.getElementById("bgMusic");
+const kissContainer = document.querySelector(".kiss-container");
+
+openBtn.onclick = () => {
+    firstPage.classList.remove("active");
+    firstPage.classList.add("hidden");
+
+    secondPage.classList.add("active");
+
+    music.play();
+
+    setInterval(createKiss, 400);
+};
+
+function createKiss() {
+    let kiss = document.createElement("div");
+    kiss.classList.add("kiss");
+    kiss.innerHTML = "💋";
+
+    kiss.style.left = Math.random() * 100 + "vw";
+    kiss.style.bottom = "0px";
+
+    kissContainer.appendChild(kiss);
+
+    setTimeout(() => {
+        kiss.remove();
+    }, 3000);
+}
